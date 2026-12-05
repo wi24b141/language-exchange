@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3f0ea" />
+  <title>Describe &amp; Find · German Game Night</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='12' fill='%234d6d6b'/><g transform='translate(4.8 4.8) scale(.6)' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21 14l-3 -3h-7a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1h9a1 1 0 0 1 1 1v10'/><path d='M14 15v2a1 1 0 0 1 -1 1h-7l-3 3v-10a1 1 0 0 1 1 -1h2'/></g></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <a class="back-link" href="index.html">
+        <span data-icon="chevron-left"></span>
+        All games
+      </a>
+      <div class="page-title-row">
+        <span class="game-chip game-chip-2" aria-hidden="true"><span data-icon="messages"></span></span>
+        <div>
+          <span class="eyebrow">Game 2</span>
+          <h1>Describe &amp; Find</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="rules-title">
+      <div class="card-header">
+        <h2 class="card-title" id="rules-title"><span data-icon="list-numbers"></span>How to play</h2>
+      </div>
+      <div class="card-body">
+        <ol class="rules">
+          <li><span>One player secretly looks at a card on the <strong>host's phone</strong>.</span></li>
+          <li><span>They describe it in <strong>any language</strong> (English, Chinese, gestures, sounds…) but must <strong>never say the word itself</strong> in any language.</span></li>
+          <li><span>Everyone else searches the <strong>word bank</strong> below and says the German word <strong>out loud</strong>.</span></li>
+          <li><span>First correct German answer <strong>scores a point</strong>. Then someone new describes.</span></li>
+        </ol>
+        <a class="btn btn-block rules-link" href="how-to-describe.html"><span data-icon="book"></span>Detailed rules</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="set-label">
+      <div class="section-label" id="set-label">Word set · everyone picks the same as the host</div>
+      <div class="tabs" role="tablist" aria-labelledby="set-label" id="set-tabs"></div>
+    </section>
+
+    <section class="card" aria-labelledby="host-title">
+      <div class="card-header">
+        <h2 class="card-title" id="host-title"><span data-icon="cards"></span>For the host</h2>
+        <span class="card-meta" id="deck-meta"></span>
+      </div>
+      <div class="card-body host-controls">
+        <button type="button" class="btn btn-primary btn-lg btn-block" id="draw-btn"><span data-icon="cards"></span>Draw a secret card</button>
+        <p class="host-hint">Only show the card to the describing player.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="bank-title">
+      <div class="card-header">
+        <h2 class="card-title"><span data-icon="books"></span><span id="bank-title">Word bank</span></h2>
+        <span class="card-meta" id="bank-meta"></span>
+      </div>
+      <div class="card-body">
+        <div class="word-grid" id="word-grid" role="tabpanel" lang="de"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Secret card overlay (host's phone) -->
+  <div class="modal" id="card-modal" hidden role="dialog" aria-modal="true" aria-labelledby="secret-title">
+    <div class="modal-panel">
+      <h2 class="modal-title" id="secret-title">Secret card</h2>
+      <div class="secret-warning">
+        <span data-icon="alert-triangle"></span>
+        Describer only! Don't say the word in any language.
+      </div>
+      <div class="secret-card">
+        <div class="secret-emoji" id="secret-emoji" aria-hidden="true"></div>
+        <div class="secret-de" id="secret-de" lang="de"></div>
+        <div class="secret-en" id="secret-en"></div>
+      </div>
+      <div class="card-meta" id="secret-meta" style="text-align: center;"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn" data-close-modal><span data-icon="eye-off"></span>Hide card</button>
+        <button type="button" class="btn btn-primary" id="next-btn">Next card<span data-icon="arrow-right"></span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/describe.js"></script>
+</body>
+</html>

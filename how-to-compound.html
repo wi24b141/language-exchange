@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3f0ea" />
+  <title>How to play: Guess the Compound Word · German Game Night</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='12' fill='%234e6478'/><g transform='translate(4.8 4.8) scale(.6)' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1'/></g></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <a class="back-link" href="compound.html">
+        <span data-icon="chevron-left"></span>
+        Back to the game
+      </a>
+      <div class="page-title-row">
+        <span class="game-chip game-chip-1" aria-hidden="true"><span data-icon="puzzle"></span></span>
+        <div>
+          <span class="eyebrow">Game 1 · Detailed rules</span>
+          <h1>Guess the Compound Word</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="idea-title">
+      <div class="card-header">
+        <h2 class="card-title" id="idea-title"><span data-icon="bulb"></span>The idea</h2>
+      </div>
+      <div class="card-body prose">
+        <p>Many German words look and sound a lot like English. You can already guess them! And German loves building long words by <strong>gluing short words together</strong>. These are called compound words. Translated piece by piece they often sound funny, but they usually make sense once you think about them.</p>
+        <p>Each card shows one German word. Compound cards also show the <strong>literal meaning of each part</strong>. Your job is to work out what the word really means in English.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="sets-title">
+      <div class="card-header">
+        <h2 class="card-title" id="sets-title"><span data-icon="category"></span>The four word sets</h2>
+      </div>
+      <div class="card-body">
+        <ul class="check-list do">
+          <li><span><strong>Easy animals &amp; Easy food:</strong> simple words that <strong>sound a lot like English</strong>. There are no parts to read, so just say the word out loud and guess. Example: <strong lang="de">Gitarre</strong> → guitar. Perfect as a warm-up!</span></li>
+          <li><span><strong>Animals &amp; Food:</strong> real compound words with the literal meaning of each part. These are trickier and funnier.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="example-title">
+      <div class="card-header">
+        <h2 class="card-title" id="example-title"><span data-icon="zoom-question"></span>Example</h2>
+      </div>
+      <div class="card-body">
+        <div class="example-box">
+          <div class="compound-word" lang="de">Handschuh</div>
+          <ul class="parts">
+            <li class="part"><span class="part-de" lang="de">Hand</span><span class="part-eq">=</span><span class="part-en">hand</span></li>
+            <li class="part-plus" aria-hidden="true">+</li>
+            <li class="part"><span class="part-de" lang="de">Schuh</span><span class="part-eq">=</span><span class="part-en">shoe</span></li>
+          </ul>
+          <div class="example-result">„hand shoe“ → glove</div>
+        </div>
+        <p class="prose" style="margin-top: 12px;">Another one: <strong lang="de">Kühlschrank</strong> = <em>kühl</em> (cool) + <em>Schrank</em> (cupboard) → a „cool cupboard“ is a <strong>fridge</strong>.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="setup-title">
+      <div class="card-header">
+        <h2 class="card-title" id="setup-title"><span data-icon="checklist"></span>What you need</h2>
+      </div>
+      <div class="card-body">
+        <ul class="check-list do">
+          <li>A host who knows the answers. They are not shown in this game. The host can look them up in <code>data.js</code> (field <code>en</code>). The bingo game shows them too, so play this game before bingo, and no peeking!</li>
+          <li>The game page open on the host's phone. Players can open it on their own phones too, so everyone can read along.</li>
+          <li>Any number of players. Play everyone against everyone, or in small teams of 2–3.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="round-title">
+      <div class="card-header">
+        <h2 class="card-title" id="round-title"><span data-icon="player-play"></span>How a round works</h2>
+      </div>
+      <div class="card-body">
+        <ol class="rules">
+          <li><span>The host picks a <strong>word set</strong> and calls out a card number, e.g. „Card 3!“ Start with an easy set, then move on to the compound words.</span></li>
+          <li><span>The host reads the German word out loud. Everyone tries to say it after them, as badly as needed.</span></li>
+          <li><span><strong>Easy sets:</strong> listen to how it sounds. <strong>Animals &amp; Food:</strong> look at the parts and their literal meaning and think about what thing could have that name.</span></li>
+          <li><span><strong>Shout your guess</strong> in English (or describe it in any language if you don't know the English word).</span></li>
+          <li><span>The host says if it's right. If nobody gets it, the host gives a hint, e.g. „It lives in trees“ or „You eat it at breakfast“.</span></li>
+          <li><span>The first correct guess <strong>wins the card</strong>. Then move on to the next card.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="win-title">
+      <div class="card-header">
+        <h2 class="card-title" id="win-title"><span data-icon="trophy"></span>Winning</h2>
+      </div>
+      <div class="card-body prose">
+        <p>Each card you win is one point. Keep count on your fingers or on paper. The player or team with the most points when the cards run out wins.</p>
+        <p>Close answers count if the idea is right. For example, „mitten“ is fine when the answer is „glove“. The host decides.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="tips-title">
+      <div class="card-header">
+        <h2 class="card-title" id="tips-title"><span data-icon="sparkles"></span>Little German secrets that help</h2>
+      </div>
+      <div class="card-body">
+        <ul class="check-list do">
+          <li><span>The <strong>last part</strong> tells you what kind of thing it is. A <em lang="de">Handschuh</em> is a kind of „shoe“ (for your hand).</span></li>
+          <li><span><strong lang="de">-chen</strong> at the end means „little“: <em lang="de">Hund</em> = dog, <em lang="de">Hündchen</em> = little dog.</span></li>
+          <li><span>All German nouns start with a <strong>capital letter</strong>. That's how you can tell <em lang="de">Tier</em> (animal) is a noun and <em lang="de">faul</em> (lazy) is not.</span></li>
+          <li><span>Some parts are old words that people barely use any more. Don't overthink it and just have fun guessing.</span></li>
+        </ul>
+        <a class="btn btn-block rules-link" href="grammar.html"><span data-icon="language"></span>More German basics</a>
+      </div>
+    </section>
+
+    <a class="btn btn-primary btn-lg btn-block" href="compound.html"><span data-icon="player-play"></span>Let's play!</a>
+  </main>
+
+  <script src="js/icons.js"></script>
+</body>
+</html>

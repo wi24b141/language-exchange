@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3f0ea" />
+  <title>„Magst du…?“ Bingo · German Game Night</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='12' fill='%237d5d6a'/><g transform='translate(4.8 4.8) scale(.6)' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M11 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M18 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M11 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/><path d='M18 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0'/></g></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <a class="back-link" href="index.html">
+        <span data-icon="chevron-left"></span>
+        All games
+      </a>
+      <div class="page-title-row">
+        <span class="game-chip game-chip-3" aria-hidden="true"><span data-icon="grid-dots"></span></span>
+        <div>
+          <span class="eyebrow">Game 3</span>
+          <h1>„Magst du…?“ Bingo</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="phrases-title">
+      <div class="card-header">
+        <h2 class="card-title" id="phrases-title"><span data-icon="message-circle"></span>Phrase helper</h2>
+      </div>
+      <div class="card-body">
+        <ul class="phrases">
+          <li class="phrase phrase-ask">
+            <span class="phrase-de" lang="de">Magst du <span class="blank">…</span>?</span>
+            <span class="phrase-en">Do you like …?</span>
+          </li>
+          <li class="phrase phrase-yes">
+            <span class="phrase-de" lang="de">Ja, ich mag <span class="blank">…</span>!</span>
+            <span class="phrase-en">Yes, I like …!</span>
+          </li>
+          <li class="phrase phrase-no">
+            <span class="phrase-de" lang="de">Nein, ich mag <span class="blank">…</span> nicht.</span>
+            <span class="phrase-en">No, I don't like ….</span>
+          </li>
+        </ul>
+        <a class="btn btn-block rules-link" href="grammar.html"><span data-icon="language"></span>Explain these sentences</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="rules-title">
+      <div class="card-header">
+        <h2 class="card-title" id="rules-title"><span data-icon="list-numbers"></span>How to play</h2>
+      </div>
+      <div class="card-body">
+        <ol class="rules">
+          <li><span>Walk around and ask people about a word on your card: <strong lang="de">„Magst du Katzen?“</strong></span></li>
+          <li><span>If they answer <strong lang="de">„Ja, ich mag …!“</strong>, tap that square and type their name.</span></li>
+          <li><span>Get a full <strong>row, column or diagonal</strong> and shout <strong>„BINGO!“</strong></span></li>
+        </ol>
+        <a class="btn btn-block rules-link" href="how-to-bingo.html"><span data-icon="book"></span>Detailed rules</a>
+      </div>
+    </section>
+
+    <div class="name-rule">
+      <span data-icon="alert-triangle"></span>
+      Each name can be used only once on your card.
+    </div>
+
+    <div class="bingo-banner" id="bingo-banner" role="status" aria-live="polite" hidden>
+      <span class="bingo-banner-title"><span data-icon="confetti"></span>BINGO!</span>
+      <span class="bingo-banner-text" id="bingo-banner-text">Shout it out loud!</span>
+    </div>
+
+    <section aria-labelledby="set-label">
+      <div class="section-label" id="set-label">Word set · ask the host which one</div>
+      <div class="tabs" role="tablist" aria-labelledby="set-label" id="set-tabs"></div>
+    </section>
+
+    <section aria-labelledby="card-title">
+      <div class="progress-row" style="margin-bottom: 8px;">
+        <h2 class="section-label" id="card-title" style="margin: 0;">Your card</h2>
+        <span id="progress"></span>
+      </div>
+      <div class="bingo-grid" id="bingo-grid"></div>
+    </section>
+
+    <button type="button" class="btn btn-danger btn-block" id="new-card-btn"><span data-icon="refresh"></span>New card</button>
+  </main>
+
+  <!-- Tap a square: who said yes? -->
+  <div class="modal" id="name-modal" hidden role="dialog" aria-modal="true" aria-labelledby="name-modal-title">
+    <form class="modal-panel" id="name-form" novalidate>
+      <h2 class="modal-title" id="name-modal-title" lang="de"></h2>
+      <p class="modal-text" id="name-modal-text"></p>
+      <div>
+        <label class="form-label" for="name-input">Their name</label>
+        <input class="form-input" id="name-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="30" />
+        <p class="form-error" id="name-error" role="alert" hidden></p>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn" data-close-modal>Cancel</button>
+        <button type="button" class="btn btn-danger" id="unmark-btn" hidden><span data-icon="eraser"></span>Unmark</button>
+        <button type="submit" class="btn btn-primary"><span data-icon="check"></span>Mark square</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- New card confirmation -->
+  <div class="modal" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-panel">
+      <h2 class="modal-title" id="confirm-title">Start a new card?</h2>
+      <p class="modal-text" id="confirm-text">You'll get 9 new random words. All names on your current card will be deleted.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn" data-close-modal>Keep my card</button>
+        <button type="button" class="btn btn-danger-solid" id="confirm-new-btn"><span data-icon="refresh"></span>Yes, new card</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/bingo.js"></script>
+</body>
+</html>
