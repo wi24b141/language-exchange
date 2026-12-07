@@ -1,4 +1,4 @@
-/* Game 1 – Guess the Compound Word
+/* Game 2 – Guess the Compound Word
  * Easy sets: just the German word (it sounds like English).
  * Animals / Food: the compound word plus the literal meaning of its parts.
  */

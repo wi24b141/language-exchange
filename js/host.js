@@ -1,4 +1,4 @@
-/* Game 2 – Describe & Find: host page (host.html)
+/* Game 3 – Describe & Find: host page (host.html)
  * Draws secret cards from the selected word set.
  */
 (function () {

@@ -5,15 +5,15 @@
  *
  *  Every game has the same FOUR word sets (tabs):
  *    1. Easy animals  → "easy.animals"  (shared by all games)
- *    2. Animals       → Game 1: "compounds.animals"
- *                       Game 2: "describe.animals"
- *                       Game 3: BOTH lists above together
+ *    2. Animals       → Game 2: "compounds.animals"
+ *                       Game 3: "describe.animals"
+ *                       Game 4: BOTH lists above together
  *    3. Easy food     → "easy.food"     (shared by all games)
- *    4. Food          → Game 1: "compounds.food"
- *                       Game 2: "describe.food"
- *                       Game 3: BOTH lists above together
+ *    4. Food          → Game 2: "compounds.food"
+ *                       Game 3: "describe.food"
+ *                       Game 4: BOTH lists above together
  *
- *  Bingo (Game 3) has no words of its own: it only uses words
+ *  Bingo (Game 4) has no words of its own: it only uses words
  *  from Games 1 and 2, so nobody has to learn extra words.
  *  That's why every word below also has a "plural" and
  *  "enPlural" — the forms used in "Magst du ___?".
@@ -40,9 +40,9 @@ const GAME_DATA = {
    * en:       English meaning (singular)
    * enPlural: English meaning as shown on the bingo square
    *
-   * Game 1 shows only "de" (players guess the meaning).
-   * Game 2 shows "de" + "emoji" (English only on the host's card).
-   * Game 3 shows "plural" + "emoji" + small "enPlural".
+   * Game 2 shows only "de" (players guess the meaning).
+   * Game 3 shows "de" + "emoji" (English only on the host's card).
+   * Game 4 shows "plural" + "emoji" + small "enPlural".
    * ---------------------------------------------------------- */
   easy: {
     animals: [
@@ -100,8 +100,8 @@ const GAME_DATA = {
    * word:  the German compound word shown on the card
    * parts: its pieces with a LITERAL English translation
    *
-   * Only "word" and "parts" are shown in Game 1. The other fields
-   * are used by bingo (Game 3) — they contain the ANSWERS, so the
+   * Only "word" and "parts" are shown in Game 2. The other fields
+   * are used by bingo (Game 4) — they contain the ANSWERS, so the
    * host can also look them up here:
    * en:       real English meaning (the answer)
    * plural:   German word as used in "Magst du ___?"

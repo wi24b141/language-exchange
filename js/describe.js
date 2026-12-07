@@ -1,4 +1,4 @@
-/* Game 2 – Describe & Find: player page (describe.html)
+/* Game 3 – Describe & Find: player page (describe.html)
  * The "Word set" picker controls the word bank.
  * The host's secret cards live on host.html (js/host.js).
  */

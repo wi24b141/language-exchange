@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3f0ea" />
+  <title>Guess the Country · Language Exchange</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='12' fill='%239a5b45'/><g transform='translate(4.8 4.8) scale(.6)' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9z'/><path d='M5 21v-7'/></g></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <a class="back-link" href="index.html">
+        <span data-icon="chevron-left"></span>
+        All games
+      </a>
+      <div class="page-title-row">
+        <span class="game-chip game-chip-1" aria-hidden="true"><span data-icon="flag"></span></span>
+        <div>
+          <span class="eyebrow">Game 1</span>
+          <h1>Guess the Country</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="rules-title">
+      <div class="card-header">
+        <h2 class="card-title" id="rules-title"><span data-icon="list-numbers"></span>How to play</h2>
+      </div>
+      <div class="card-body">
+        <ol class="rules">
+          <li><span>The host shows a photo: a dish, a city, a place…</span></li>
+          <li><span>Hold up the flag of the country you guess it's from.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="flags-label">
+      <div class="flags-head">
+        <h2 class="section-label" id="flags-label">The flags</h2>
+        <span class="tap-hint"><span data-icon="zoom-in"></span>Tap a flag to make it bigger</span>
+      </div>
+      <div class="flag-grid" id="flag-grid"></div>
+    </section>
+  </main>
+
+  <div class="flag-pop" id="flag-pop" role="dialog" aria-modal="true" aria-labelledby="flag-pop-en" hidden>
+    <div class="flag-pop-backdrop" id="flag-pop-backdrop"></div>
+    <button type="button" class="flag-pop-close" id="flag-pop-close" aria-label="Close"><span data-icon="x"></span></button>
+    <div class="flag-pop-stage" id="flag-pop-stage"></div>
+    <div class="flag-pop-names" id="flag-pop-names">
+      <span class="flag-pop-en" id="flag-pop-en"></span>
+      <span class="flag-pop-zh" id="flag-pop-zh" lang="zh-Hant-TW"></span>
+      <span class="flag-pop-native" id="flag-pop-native"></span>
+    </div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/flags.js"></script>
+</body>
+</html>

@@ -4,22 +4,22 @@ Answers for all word sets, with the Chinese translation in Traditional Chinese (
 
 - **Pinyin** follows Taiwan's standard Mandarin pronunciation (Ministry of Education dictionary), e.g. 企鵝 *qì'é*, not *qǐ'é*.
 - **Words** are the ones used in Taiwan, e.g. 番茄, 無尾熊, 奇異果, 起司, 馬鈴薯.
-- **Bingo (Game 3)** has no words of its own. It uses the words below, so these tables cover it too.
+- **Bingo (Game 4)** has no words of its own. It uses the words below, so these tables cover it too.
 
 Contents:
 
 1. [Easy animals](#1-easy-animals-games-1-2-and-3) (Games 1, 2 and 3)
 2. [Easy food](#2-easy-food-games-1-2-and-3) (Games 1, 2 and 3)
-3. [Animals: Game 1 compound words](#3-animals-game-1-compound-words)
-4. [Animals: Game 2 word bank](#4-animals-game-2-word-bank)
-5. [Food: Game 1 compound words](#5-food-game-1-compound-words)
-6. [Food: Game 2 word bank](#6-food-game-2-word-bank)
+3. [Animals: Game 2 compound words](#3-animals-game-2-compound-words)
+4. [Animals: Game 3 word bank](#4-animals-game-3-word-bank)
+5. [Food: Game 2 compound words](#5-food-game-2-compound-words)
+6. [Food: Game 3 word bank](#6-food-game-3-word-bank)
 
 ---
 
 ## 1. Easy animals (Games 1, 2 and 3)
 
-Numbers match the card numbers in Game 1.
+Numbers match the card numbers in Game 2.
 
 | # | German | English | 中文 | Pinyin |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Numbers match the card numbers in Game 1.
 
 ## 2. Easy food (Games 1, 2 and 3)
 
-Numbers match the card numbers in Game 1.
+Numbers match the card numbers in Game 2.
 
 | # | German | English | 中文 | Pinyin |
 |---|---|---|---|---|
@@ -75,9 +75,9 @@ Numbers match the card numbers in Game 1.
 | 23 | 🧇 Waffel | waffle | 格子鬆餅 | gézi sōngbǐng |
 | 24 | 🍿 Popcorn | popcorn | 爆米花 | bàomǐhuā |
 
-## 3. Animals: Game 1 compound words
+## 3. Animals: Game 2 compound words
 
-Numbers match the card numbers in Game 1. "Literal parts" is what players see on the card.
+Numbers match the card numbers in Game 2. "Literal parts" is what players see on the card.
 
 | # | German | Literal parts | Answer | 中文 | Pinyin |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Numbers match the card numbers in Game 1. "Literal parts" is what players see on
 | 15 | 🐡 Kugelfisch | Kugel (ball) + Fisch (fish) | pufferfish | 河豚 | hétún |
 | 16 | 🦇 Fledermaus | fledern (to flutter, old word) + Maus (mouse) | bat | 蝙蝠 | biānfú |
 
-## 4. Animals: Game 2 word bank
+## 4. Animals: Game 3 word bank
 
 Alphabetical, like the word bank in the app. The host's secret cards show the same words in random order.
 
@@ -129,9 +129,9 @@ Alphabetical, like the word bank in the app. The host's secret cards show the sa
 | 🐯 Tiger | tiger | 老虎 | lǎohǔ |
 | 🐦 Vogel | bird | 鳥 | niǎo |
 
-## 5. Food: Game 1 compound words
+## 5. Food: Game 2 compound words
 
-Numbers match the card numbers in Game 1. "Literal parts" is what players see on the card.
+Numbers match the card numbers in Game 2. "Literal parts" is what players see on the card.
 
 | # | German | Literal parts | Answer | 中文 | Pinyin |
 |---|---|---|---|---|---|
@@ -152,7 +152,7 @@ Numbers match the card numbers in Game 1. "Literal parts" is what players see on
 | 15 | 🍇 Stachelbeere | Stachel (spike) + Beere (berry) | gooseberry | 醋栗 | cùlì |
 | 16 | 🥔 Kartoffelpuffer | Kartoffel (potato) + Puffer (buffer) | potato pancake | 馬鈴薯煎餅 | mǎlíngshǔ jiānbǐng |
 
-## 6. Food: Game 2 word bank
+## 6. Food: Game 3 word bank
 
 Alphabetical, like the word bank in the app. The host's secret cards show the same words in random order.
 

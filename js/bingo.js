@@ -1,4 +1,4 @@
-/* Game 3 – "Magst du…?" Bingo */
+/* Game 4 – "Magst du…?" Bingo */
 (function () {
   const STORAGE_KEY = "german-games.bingo.v3"; /* v3: words come only from Games 1 & 2 */
   const SIZE = 3;
@@ -7,7 +7,7 @@
 
   /* Bingo has no words of its own: every set is built from Games 1 and 2.
    *   Easy sets       → the shared easy lists
-   *   Animals / Food  → Game 1 (compounds) + Game 2 (describe) together
+   *   Animals / Food  → Game 2 (compounds) + Game 3 (describe) together
    * Each word is turned into its "Magst du ___?" form: { de, emoji, en }. */
   function toBingoWord(item) {
     const de = item.plural || item.de || item.word;
